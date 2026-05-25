@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-generativeai
+pydantic
+python-dotenv
+sqlalchemy
+pandas
+python-multipart
+cors
